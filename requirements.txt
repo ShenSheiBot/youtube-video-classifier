@@ -1,0 +1,16 @@
+# YouTube Video Analyzer Requirements
+# Install with: pip install -r requirements.txt
+
+# Core dependencies for Gemini API
+google-genai>=1.29.0        # Official Google Generative AI Python client for Gemini
+pydantic>=2.0.0            # Data validation and schema enforcement
+pandas>=2.0.0              # Data manipulation and Excel/CSV export
+openpyxl>=3.1.0            # Excel file writing support (.xlsx)
+tqdm>=4.65.0               # Progress bar for parallel processing
+
+# Dependencies that come with the above packages
+# - google-auth (authentication)
+# - httpx (HTTP client)
+# - numpy (pandas dependency)
+# - python-dateutil (date handling)
+# - typing-extensions (enhanced typing)

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.video_analyzer_checkpoints/
+.claude/
+*.zip
+
+# Don't commit API keys
+.env
